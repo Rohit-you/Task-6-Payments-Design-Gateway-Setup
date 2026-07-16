@@ -1,0 +1,2 @@
+average_match_score,median_match_score,percent_full_match,percent_zero_match,total_pairs_checked,precision,recall
+0.4133333333333332,0.5,0.15,0.29,100,0.625,1.0
